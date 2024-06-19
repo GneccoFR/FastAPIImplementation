@@ -25,13 +25,11 @@ To run the app for the first time, you will need to create the database for the 
 
 Then, since this is a Dockerized app, you can just run these following commands(the first to build the Docker Image, and the second to run the app):
 
-'''
-{
-  docker build -t appimage .
 
-  docker run -p 8000:8000 --name appcontainer appimage
-}
-'''
+  >*docker build -t appimage .*
+
+  >*docker run -p 8000:8000 --name appcontainer appimage*
+
 
 Once your app is running, you can just click on the following link to the FastAPI UGUI to use the app:
 
